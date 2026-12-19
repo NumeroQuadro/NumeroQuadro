@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 346" width="1120" height="346" role="img" aria-labelledby="title desc">
-<title id="title">239 vibe-coding days, Gruvbox theme</title>
-<desc id="desc">Public aggregate of Dmitriy&#x27;s AI coding activity from Jun 1, 2025 through Dec 18, 2026: 239 active days, 1,145 sessions, 10,933 prompts, 42,690 tool calls, and 35,879 recorded LLM requests.</desc>
+<title id="title">238 vibe-coding days, Gruvbox theme</title>
+<desc id="desc">Public aggregate of Dmitriy&#x27;s AI coding activity from Jun 1, 2025 through Dec 19, 2026: 238 active days, 1,128 sessions, 9,682 prompts, 41,748 tool calls, and 34,888 recorded LLM requests.</desc>
 <style>
 :root{color-scheme:light dark;--bg:#1d2021;--surface:#282828;--fg:#ebdbb2;--muted:#a89984;--border:#504945;--empty:#3c3836;--l1:#689d6a;--l2:#98971a;--l3:#d79921;--l4:#d65d0e;--accent:#fabd2f}
 @media(prefers-color-scheme:light){:root{--bg:#f2e5bc;--surface:#fbf1c7;--fg:#3c3836;--muted:#7c6f64;--border:#d5c4a1;--empty:#d5c4a1;--l1:#689d6a;--l2:#98971a;--l3:#d79921;--l4:#d65d0e;--accent:#b57614}}
@@ -8,7 +8,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 .muted{fill:var(--muted)}.accent{fill:var(--accent)}.small{font-size:13px}.micro{font-size:10px}.month{font-size:12px}.title{font-size:22px;font-weight:600}.value{font-size:14px;font-weight:600}.label{font-size:9px;fill:var(--muted)}.card{fill:var(--surface);stroke:var(--border);stroke-width:1}.day{stroke-width:.5}.outside{fill:var(--bg);stroke:none}.l0{fill:var(--empty);stroke:var(--border)}.l1{fill:var(--l1);stroke:none}.l2{fill:var(--l2);stroke:none}.l3{fill:var(--l3);stroke:none}.l4{fill:var(--l4);stroke:none}
 </style>
 <rect width="100%" height="100%" fill="var(--bg)"/>
-<text x="22" y="38" class="title">239 vibe-coding days</text>
+<text x="22" y="38" class="title">238 vibe-coding days</text>
 <text x="681" y="39" class="muted small">Jun 2025 - Dec 2026 / public aggregate</text>
 <rect class="card" x="22" y="62" width="875" height="248" rx="6"/>
 <text x="78" y="90" class="month">Jun</text>
@@ -378,7 +378,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect class="day l0" x="286" y="131" width="10" height="10" rx="2">
   <title>2025-09-23: no stored session activity</title>
 </rect>
-<rect class="day l1" x="286" y="144" width="10" height="10" rx="2">
+<rect class="day l2" x="286" y="144" width="10" height="10" rx="2">
   <title>2025-09-24: 1 sessions, 5 prompts, 10 tool calls, 0 LLM requests</title>
 </rect>
 <rect class="day l0" x="286" y="157" width="10" height="10" rx="2">
@@ -486,7 +486,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect class="day l4" x="351" y="144" width="10" height="10" rx="2">
   <title>2025-10-29: 3 sessions, 73 prompts, 168 tool calls, 0 LLM requests</title>
 </rect>
-<rect class="day l3" x="351" y="157" width="10" height="10" rx="2">
+<rect class="day l4" x="351" y="157" width="10" height="10" rx="2">
   <title>2025-10-30: 6 sessions, 25 prompts, 74 tool calls, 0 LLM requests</title>
 </rect>
 <rect class="day l4" x="351" y="170" width="10" height="10" rx="2">
@@ -678,7 +678,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect class="day l0" x="468" y="157" width="10" height="10" rx="2">
   <title>2026-01-01: no stored session activity</title>
 </rect>
-<rect class="day l2" x="468" y="170" width="10" height="10" rx="2">
+<rect class="day l3" x="468" y="170" width="10" height="10" rx="2">
   <title>2026-01-02: 6 sessions, 0 prompts, 0 tool calls, 0 LLM requests</title>
 </rect>
 <rect class="day l3" x="468" y="183" width="10" height="10" rx="2">
@@ -696,7 +696,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect class="day l4" x="481" y="144" width="10" height="10" rx="2">
   <title>2026-01-07: 11 sessions, 24 prompts, 0 tool calls, 44 LLM requests</title>
 </rect>
-<rect class="day l3" x="481" y="157" width="10" height="10" rx="2">
+<rect class="day l4" x="481" y="157" width="10" height="10" rx="2">
   <title>2026-01-08: 6 sessions, 16 prompts, 0 tool calls, 59 LLM requests</title>
 </rect>
 <rect class="day l3" x="481" y="170" width="10" height="10" rx="2">
@@ -798,7 +798,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect class="day l0" x="546" y="131" width="10" height="10" rx="2">
   <title>2026-02-10: no stored session activity</title>
 </rect>
-<rect class="day l2" x="546" y="144" width="10" height="10" rx="2">
+<rect class="day l3" x="546" y="144" width="10" height="10" rx="2">
   <title>2026-02-11: 6 sessions, 0 prompts, 0 tool calls, 0 LLM requests</title>
 </rect>
 <rect class="day l0" x="546" y="157" width="10" height="10" rx="2">
@@ -1063,7 +1063,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
   <title>2026-05-09: 10 sessions, 87 prompts, 654 tool calls, 544 LLM requests</title>
 </rect>
 <rect class="day l4" x="715" y="105" width="10" height="10" rx="2">
-  <title>2026-05-10: 44 sessions, 2,809 prompts, 410 tool calls, 3,734 LLM requests</title>
+  <title>2026-05-10: 43 sessions, 2,703 prompts, 352 tool calls, 3,663 LLM requests</title>
 </rect>
 <rect class="day l4" x="715" y="118" width="10" height="10" rx="2">
   <title>2026-05-11: 67 sessions, 980 prompts, 1,090 tool calls, 1,906 LLM requests</title>
@@ -1090,7 +1090,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
   <title>2026-05-18: 6 sessions, 54 prompts, 315 tool calls, 199 LLM requests</title>
 </rect>
 <rect class="day l4" x="728" y="131" width="10" height="10" rx="2">
-  <title>2026-05-19: 7 sessions, 219 prompts, 420 tool calls, 364 LLM requests</title>
+  <title>2026-05-19: 6 sessions, 67 prompts, 366 tool calls, 220 LLM requests</title>
 </rect>
 <rect class="day l0" x="728" y="144" width="10" height="10" rx="2">
   <title>2026-05-20: no stored session activity</title>
@@ -1119,7 +1119,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect class="day l3" x="741" y="157" width="10" height="10" rx="2">
   <title>2026-05-28: 1 sessions, 19 prompts, 130 tool calls, 66 LLM requests</title>
 </rect>
-<rect class="day l3" x="741" y="170" width="10" height="10" rx="2">
+<rect class="day l4" x="741" y="170" width="10" height="10" rx="2">
   <title>2026-05-29: 3 sessions, 10 prompts, 140 tool calls, 91 LLM requests</title>
 </rect>
 <rect class="day l0" x="741" y="183" width="10" height="10" rx="2">
@@ -1164,8 +1164,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect class="day l0" x="767" y="170" width="10" height="10" rx="2">
   <title>2026-06-12: no stored session activity</title>
 </rect>
-<rect class="day l4" x="767" y="183" width="10" height="10" rx="2">
-  <title>2026-06-13: 3 sessions, 136 prompts, 92 tool calls, 127 LLM requests</title>
+<rect class="day l2" x="767" y="183" width="10" height="10" rx="2">
+  <title>2026-06-13: 2 sessions, 6 prompts, 4 tool calls, 6 LLM requests</title>
 </rect>
 <rect class="day l0" x="780" y="105" width="10" height="10" rx="2">
   <title>2026-06-14: no stored session activity</title>
@@ -1233,7 +1233,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect class="day l4" x="819" y="105" width="10" height="10" rx="2">
   <title>2026-07-05: 3 sessions, 55 prompts, 528 tool calls, 351 LLM requests</title>
 </rect>
-<rect class="day l1" x="819" y="118" width="10" height="10" rx="2">
+<rect class="day l2" x="819" y="118" width="10" height="10" rx="2">
   <title>2026-07-06: 1 sessions, 2 prompts, 13 tool calls, 14 LLM requests</title>
 </rect>
 <rect class="day l4" x="819" y="131" width="10" height="10" rx="2">
@@ -1356,8 +1356,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect class="day l0" x="884" y="183" width="10" height="10" rx="2">
   <title>2026-08-15: no stored session activity</title>
 </rect>
-<rect class="day l4" x="897" y="105" width="10" height="10" rx="2">
-  <title>2026-08-16: 3 sessions, 124 prompts, 114 tool calls, 124 LLM requests</title>
+<rect class="day l1" x="897" y="105" width="10" height="10" rx="2">
+  <title>2026-08-16: 1 sessions, 2 prompts, 4 tool calls, 4 LLM requests</title>
 </rect>
 <rect class="day l0" x="897" y="118" width="10" height="10" rx="2">
   <title>2026-08-17: no stored session activity</title>
@@ -1372,10 +1372,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
   <title>2026-08-20: 6 sessions, 21 prompts, 286 tool calls, 207 LLM requests</title>
 </rect>
 <rect class="day l4" x="897" y="170" width="10" height="10" rx="2">
-  <title>2026-08-21: 6 sessions, 547 prompts, 1,005 tool calls, 854 LLM requests</title>
+  <title>2026-08-21: 2 sessions, 106 prompts, 608 tool calls, 489 LLM requests</title>
 </rect>
 <rect class="day l4" x="897" y="183" width="10" height="10" rx="2">
-  <title>2026-08-22: 6 sessions, 275 prompts, 553 tool calls, 401 LLM requests</title>
+  <title>2026-08-22: 3 sessions, 32 prompts, 330 tool calls, 190 LLM requests</title>
 </rect>
 <rect class="day l2" x="910" y="105" width="10" height="10" rx="2">
   <title>2026-08-23: 1 sessions, 9 prompts, 13 tool calls, 18 LLM requests</title>
@@ -1396,19 +1396,19 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
   <title>2026-08-28: 4 sessions, 140 prompts, 115 tool calls, 168 LLM requests</title>
 </rect>
 <rect class="day l4" x="910" y="183" width="10" height="10" rx="2">
-  <title>2026-08-29: 8 sessions, 40 prompts, 0 tool calls, 283 LLM requests</title>
+  <title>2026-08-29: 6 sessions, 35 prompts, 0 tool calls, 281 LLM requests</title>
 </rect>
 <rect class="day l4" x="923" y="105" width="10" height="10" rx="2">
   <title>2026-08-30: 3 sessions, 25 prompts, 0 tool calls, 250 LLM requests</title>
 </rect>
-<rect class="day l4" x="923" y="118" width="10" height="10" rx="2">
-  <title>2026-08-31: 2 sessions, 50 prompts, 38 tool calls, 30 LLM requests</title>
+<rect class="day l1" x="923" y="118" width="10" height="10" rx="2">
+  <title>2026-08-31: 1 sessions, 3 prompts, 0 tool calls, 2 LLM requests</title>
 </rect>
 <rect class="day l2" x="923" y="131" width="10" height="10" rx="2">
   <title>2026-09-01: 1 sessions, 7 prompts, 0 tool calls, 31 LLM requests</title>
 </rect>
 <rect class="day l3" x="923" y="144" width="10" height="10" rx="2">
-  <title>2026-09-02: 3 sessions, 18 prompts, 4 tool calls, 48 LLM requests</title>
+  <title>2026-09-02: 2 sessions, 12 prompts, 0 tool calls, 43 LLM requests</title>
 </rect>
 <rect class="day l3" x="923" y="157" width="10" height="10" rx="2">
   <title>2026-09-03: 2 sessions, 9 prompts, 0 tool calls, 27 LLM requests</title>
@@ -1695,8 +1695,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect class="day l0" x="1105" y="105" width="10" height="10" rx="2">
   <title>2026-12-06: no stored session activity</title>
 </rect>
-<rect class="day l1" x="1105" y="118" width="10" height="10" rx="2">
-  <title>2026-12-07: 1 sessions, 3 prompts, 0 tool calls, 8 LLM requests</title>
+<rect class="day l0" x="1105" y="118" width="10" height="10" rx="2">
+  <title>2026-12-07: no stored session activity</title>
 </rect>
 <rect class="day l0" x="1105" y="131" width="10" height="10" rx="2">
   <title>2026-12-08: no stored session activity</title>
@@ -1719,8 +1719,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect class="day l4" x="1118" y="118" width="10" height="10" rx="2">
   <title>2026-12-14: 3 sessions, 36 prompts, 2 tool calls, 124 LLM requests</title>
 </rect>
-<rect class="day l2" x="1118" y="131" width="10" height="10" rx="2">
-  <title>2026-12-15: 1 sessions, 2 prompts, 0 tool calls, 26 LLM requests</title>
+<rect class="day l3" x="1118" y="131" width="10" height="10" rx="2">
+  <title>2026-12-15: 1 sessions, 6 prompts, 30 tool calls, 110 LLM requests</title>
 </rect>
 <rect class="day l1" x="1118" y="144" width="10" height="10" rx="2">
   <title>2026-12-16: 1 sessions, 2 prompts, 0 tool calls, 2 LLM requests</title>
@@ -1731,10 +1731,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect class="day l0" x="1118" y="170" width="10" height="10" rx="2">
   <title>2026-12-18: no stored session activity</title>
 </rect>
-<rect class="day outside" x="1118" y="183" width="10" height="10" rx="2">
-  <title>2026-12-19: outside snapshot range</title>
+<rect class="day l0" x="1118" y="183" width="10" height="10" rx="2">
+  <title>2026-12-19: no stored session activity</title>
 </rect>
-<text x="78" y="226" class="muted small">1,145 sessions - 10,933 prompts - 42,690 tool calls - 35,879 LLM requests</text>
+<text x="78" y="226" class="muted small">1,128 sessions - 9,682 prompts - 41,748 tool calls - 34,888 LLM requests</text>
 <text x="698" y="226" class="muted small">Less</text>
 <rect class="day l0" x="738" y="215" width="10" height="10" rx="2"/>
 <rect class="day l1" x="755" y="215" width="10" height="10" rx="2"/>
@@ -1743,13 +1743,13 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <rect class="day l4" x="806" y="215" width="10" height="10" rx="2"/>
 <text x="829" y="226" class="muted small">More</text>
 <line x1="78" y1="246" x2="875" y2="246" stroke="var(--border)"/>
-<text x="78" y="274" class="muted small">239 of 566 days active  /  first stored Jul 31  /  longest streak 20 days</text>
+<text x="78" y="274" class="muted small">238 of 567 days active  /  first stored Jul 31  /  longest streak 20 days</text>
 <rect class="card" x="926" y="22" width="172" height="302" rx="6"/>
 <text x="944" y="47" class="value">Snapshot</text>
 <text x="944" y="64" class="muted micro">Jun 2025 - Dec 2026</text>
 <line x1="944" y1="78" x2="1080" y2="78" stroke="var(--border)"/>
 <text x="944" y="98" class="label">ACTIVE SHARE</text>
-<text x="944" y="117" class="value">42.2%</text>
+<text x="944" y="117" class="value">42.0%</text>
 <text x="1020" y="98" class="label">LONGEST</text>
 <text x="1020" y="117" class="value">20 days</text>
 <text x="944" y="143" class="label">CLOSING</text>
@@ -1763,21 +1763,19 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <text x="944" y="225" class="muted micro">Antigrav.</text>
 <text x="1000" y="225" class="value" text-anchor="end">50</text>
 <text x="944" y="240" class="muted micro">Codex</text>
-<text x="1000" y="240" class="value" text-anchor="end">96</text>
+<text x="1000" y="240" class="value" text-anchor="end">95</text>
 <text x="944" y="255" class="muted micro">Codex-2</text>
 <text x="1000" y="255" class="value" text-anchor="end">51</text>
 <text x="944" y="270" class="muted micro">Codex c.</text>
 <text x="1000" y="270" class="value" text-anchor="end">494</text>
-<text x="1012" y="210" class="muted micro">Claude</text>
-<text x="1080" y="210" class="value" text-anchor="end">16</text>
-<text x="1012" y="225" class="muted micro">Claude c.</text>
-<text x="1080" y="225" class="value" text-anchor="end">2</text>
-<text x="1012" y="240" class="muted micro">Gemini</text>
-<text x="1080" y="240" class="value" text-anchor="end">136</text>
-<text x="1012" y="255" class="muted micro">Kimi</text>
-<text x="1080" y="255" class="value" text-anchor="end">60</text>
+<text x="1012" y="210" class="muted micro">Claude c.</text>
+<text x="1080" y="210" class="value" text-anchor="end">2</text>
+<text x="1012" y="225" class="muted micro">Gemini</text>
+<text x="1080" y="225" class="value" text-anchor="end">136</text>
+<text x="1012" y="240" class="muted micro">Kimi</text>
+<text x="1080" y="240" class="value" text-anchor="end">60</text>
 <line x1="944" y1="291" x2="1080" y2="291" stroke="var(--border)"/>
 <text x="944" y="306" class="label">GENERATED</text>
-<text x="944" y="322" class="value">Dec 18, 2026</text>
+<text x="944" y="322" class="value">Dec 19, 2026</text>
 <!-- Public daily and source-level aggregate counts only. -->
 </svg>
